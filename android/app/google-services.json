@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443042746033",
+    "project_id": "farmereats-3a78f",
+    "storage_bucket": "farmereats-3a78f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443042746033:android:0c5c93354da782b2079c90",
+        "android_client_info": {
+          "package_name": "com.example.farmereats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDglnzibQHjUUCkOjih0F72HvlX7YBg0Eg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
